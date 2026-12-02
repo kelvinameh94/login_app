@@ -32,12 +32,12 @@ Widget buildLogo() {
       decoration: BoxDecoration(
         shape: BoxShape.circle,
         border: Border.all(
-          color: Colors.orange.withOpacity(0.5),
+          color: Colors.redAccent.withOpacity(0.6),
           width: 2,
         ),
         boxShadow: [
           BoxShadow(
-            color: Colors.green.withOpacity(0.1),
+            color: Colors.redAccent.withOpacity(0.15),
             blurRadius: 15,
             spreadRadius: 2,
           ),
@@ -45,7 +45,7 @@ Widget buildLogo() {
       ),
       child: ClipOval(
         child: Image.asset(
-          'assets/images/logo.jpg',
+          'assets/images/logo.png',
           fit: BoxFit.contain,
         ),
       ),
@@ -61,9 +61,9 @@ Widget buildAuthLayout({required Key formKey, required List<Widget> children}) {
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
           colors: [
-            Colors.orange.withOpacity(0.08),
+            Colors.redAccent.shade400.withOpacity(0.25),
             Colors.white,
-            Colors.green.withOpacity(0.08),
+            Colors.black.withOpacity(0.12),
           ],
         ),
       ),
